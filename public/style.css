@@ -1,0 +1,91 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+  padding: 2rem 1rem;
+}
+
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+h1 { font-size: 1.75rem; font-weight: 700; }
+h2 { font-size: 1rem; font-weight: 600; margin-bottom: 1rem; color: #374151; }
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08);
+}
+
+/* Form */
+.field { display: flex; flex-direction: column; gap: .35rem; margin-bottom: 1rem; }
+label { font-size: .85rem; font-weight: 500; color: #4b5563; }
+input[type="text"], input[type="email"] {
+  padding: .5rem .75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: .95rem;
+  transition: border-color .15s;
+}
+input:focus { outline: none; border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99,102,241,.15); }
+
+.form-actions { display: flex; gap: .75rem; }
+
+button {
+  padding: .5rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  font-size: .9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background .15s;
+}
+button[type="submit"] { background: #6366f1; color: #fff; }
+button[type="submit"]:hover { background: #4f46e5; }
+button.secondary { background: #e5e7eb; color: #374151; }
+button.secondary:hover { background: #d1d5db; }
+button.hidden { display: none; }
+
+/* Table */
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+thead th {
+  text-align: left;
+  padding: .6rem .75rem;
+  font-size: .8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #6b7280;
+  border-bottom: 1px solid #e5e7eb;
+}
+tbody tr { border-bottom: 1px solid #f3f4f6; }
+tbody tr:last-child { border-bottom: none; }
+tbody td { padding: .7rem .75rem; }
+.empty { text-align: center; color: #9ca3af; padding: 2rem 0; }
+
+/* Row actions */
+.row-actions { display: flex; gap: .5rem; justify-content: flex-end; }
+.btn-edit {
+  padding: .3rem .7rem;
+  font-size: .8rem;
+  background: #ede9fe;
+  color: #6d28d9;
+  border-radius: 5px;
+}
+.btn-edit:hover { background: #ddd6fe; }
+.btn-delete {
+  padding: .3rem .7rem;
+  font-size: .8rem;
+  background: #fee2e2;
+  color: #b91c1c;
+  border-radius: 5px;
+}
+.btn-delete:hover { background: #fecaca; }
